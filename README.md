@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kayki-macedo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-5741AB?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/kayki-macedo/"><img alt="LinkedIn" src="./assets/linkedin.svg"></a>
   <a href="mailto:macedokayki@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7545B6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   <a href="https://github.com/Macedo-Kayki?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/Reposit%C3%B3rios-382D67?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
@@ -83,4 +83,4 @@ Sou responsável pelo desenvolvimento do **portal juninhos.com** e pela criaçã
   <img width="100%" alt="Calendário de contribuições de Kayki Macedo" src="./assets/activity-light.svg">
 </picture>
 
-<sub>Retrato do calendário público em 2026-12-22. A luz marca a passagem das semanas. [Atividade atual](https://github.com/Macedo-Kayki)</sub>
+<sub>Retrato do calendário público em 2026-12-22. Cada coluna é uma semana, de domingo a sábado. A nave segue as semanas da esquerda para a direita. As estrelas vão de 0 (sem contribuições) a 4 (maior intensidade). [Atividade atual](https://github.com/Macedo-Kayki)</sub>

@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kayki-macedo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-5741AB?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/kayki-macedo/"><img alt="LinkedIn" src="./assets/linkedin.svg"></a>
   <a href="mailto:macedokayki@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7545B6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   <a href="https://github.com/Macedo-Kayki?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-382D67?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
@@ -83,4 +83,4 @@ I’m responsible for developing the **juninhos.com portal** and creating the **
   <img width="100%" alt="Kayki Macedo’s contribution calendar" src="./assets/activity-light.svg">
 </picture>
 
-<sub>Snapshot of my public calendar on 2026-12-22. The light moves across the weeks. [Current activity](https://github.com/Macedo-Kayki)</sub>
+<sub>Snapshot of my public calendar on 2026-12-22. Each column spans Sunday to Saturday. The ship travels through the weeks from left to right. Stars range from 0 (no contributions) to 4 (highest activity). [Current activity](https://github.com/Macedo-Kayki)</sub>
