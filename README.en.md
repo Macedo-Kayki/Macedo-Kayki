@@ -17,7 +17,7 @@
 
 ## 👋 About me
 
-At **DSTEC**, I build applications with **Laravel, React and TypeScript**. I work on **financial integrations** involving taxes such as ISS, fees, RCD and other processes.
+At **DSTEC**, I build applications with **Laravel, React and TypeScript**. I work on **financial integrations** involving taxes, fees and other financial processes.
 
 I also build reports in **JasperReports**, from writing SQL queries in **PostgreSQL** to designing how the reports present the data. I document internal processes so the team can refer to them in their daily work.
 

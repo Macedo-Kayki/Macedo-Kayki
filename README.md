@@ -17,7 +17,7 @@
 
 ## 👋 Sobre mim
 
-Na **DSTEC**, desenvolvo aplicações com **Laravel, React e TypeScript**. Trabalho com **integrações financeiras** que envolvem impostos como o ISS, taxas, RCD e outros processos.
+Na **DSTEC**, desenvolvo aplicações com **Laravel, React e TypeScript**. Trabalho com **integrações financeiras** que envolvem impostos, taxas e outros processos financeiros.
 
 Também desenvolvo relatórios no **JasperReports**, desde as consultas SQL que escrevo no **PostgreSQL** até a apresentação dos dados. Documento os processos internos para que a equipe possa consultá-los no dia a dia.
 
