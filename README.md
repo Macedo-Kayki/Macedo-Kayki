@@ -17,11 +17,13 @@
 
 ## 👋 Sobre mim
 
-Na **DSTEC**, desenvolvo aplicações com **Laravel, React e TypeScript**. Trabalho em integrações bancárias, escrevo consultas SQL no PostgreSQL para gerar relatórios e documento processos internos.
+Na **DSTEC**, desenvolvo aplicações com **Laravel, React e TypeScript**. Trabalho com **integrações financeiras** que envolvem impostos como o ISS, taxas, RCD e outros processos.
+
+Também desenvolvo relatórios no **JasperReports**, desde as consultas SQL que escrevo no **PostgreSQL** até a apresentação dos dados. Documento os processos internos para que a equipe possa consultá-los no dia a dia.
 
 - 🎓 Curso o 5º semestre de **Análise e Desenvolvimento de Sistemas** e pretendo concluir em julho de 2027.
 - 📚 Atualmente, estudo **Engenharia de IA**.
-- 🧪 Uso IA para explorar soluções, revisar código e preparar casos de teste.
+- 🧪 Orquestro agentes de IA para agilizar o desenvolvimento. Antes de cada entrega, reviso o código e testo as alterações para garantir que atendam aos requisitos.
 
 ---
 

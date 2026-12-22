@@ -17,11 +17,13 @@
 
 ## 👋 About me
 
-At **DSTEC**, I build applications with **Laravel, React and TypeScript**. I work on banking integrations, write SQL queries in PostgreSQL for reports and document internal processes.
+At **DSTEC**, I build applications with **Laravel, React and TypeScript**. I work on **financial integrations** involving taxes such as ISS, fees, RCD and other processes.
+
+I also build reports in **JasperReports**, from writing SQL queries in **PostgreSQL** to designing how the reports present the data. I document internal processes so the team can refer to them in their daily work.
 
 - 🎓 I’m in my fifth semester of **Systems Analysis and Development** and expect to graduate in July 2027.
 - 📚 I am currently studying **AI Engineering**.
-- 🧪 I use AI to explore solutions, review code and design test cases.
+- 🧪 I coordinate AI agents to speed up development. Before each delivery, I review the code and test the changes against the requirements.
 
 ---
 
