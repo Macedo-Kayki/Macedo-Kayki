@@ -1,0 +1,103 @@
+[Português](README.md) · **English**
+
+<h1 align="center">Kayki Macedo</h1>
+<h3 align="center">Junior Full Stack Developer</h3>
+
+<p align="center">
+  <img alt="Web applications, data and real time" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2850&amp;pause=1250&amp;color=9266E8&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=48&amp;lines=From+the+interface+to+the+database;From+the+first+round+to+the+dashboard;From+connection+to+real-time+video">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kayki-macedo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-5741AB?style=for-the-badge"></a>
+  <a href="mailto:macedokayki@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7545B6?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://github.com/Macedo-Kayki?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-382D67?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
+
+---
+
+## 👋 About me
+
+At **DSTEC**, I build applications with **Laravel, React and TypeScript**. I work on banking integrations, write SQL queries in PostgreSQL for reports and document internal processes.
+
+- 🎓 I’m in my fifth semester of **Systems Analysis and Development** and expect to graduate in July 2027.
+- 📚 I’m studying Java in depth. I also own **NextEstudos**.
+- 🧪 I use AI to explore solutions, review code and design test cases.
+
+---
+
+## 🚀 Selected projects
+
+| Project | What I built | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **CompTracker** | Dashboards to compare VALORANT teams by map and analyze individual rounds. | **41,700 matches** and **1.7 million rounds** through Oct 20, 2026. Python, PySpark, Spark SQL. | [Code](https://github.com/Macedo-Kayki/CompTracker) |
+| **ScreenShare** | Real-time screen sharing between browsers. | Node.js, Express and Socket.IO for signaling. WebRTC for peer-to-peer streaming. | [Code](https://github.com/Macedo-Kayki/screenshare) |
+| **Juninhos** | Dashboard for exploring community survey results and project ideas. | In-browser CSV processing to organize teams by project. | [Dashboard](https://github.com/Macedo-Kayki/Leitura-CSV-Juninhos) |
+
+## 🤝 Community
+
+I’m the **Operations Lead** at **Juninhos Community**. The dashboard helps match members’ interests with project ideas from the community.
+
+---
+
+## 🛠️ Technologies I use at work and in my studies
+
+**Programming languages**
+
+<img alt="PHP" src="https://img.shields.io/badge/PHP-676FA3?style=for-the-badge&amp;logo=php&amp;logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-EFD447?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-366C9B?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+<img alt="Java" src="https://img.shields.io/badge/Java-B74728?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+<img alt="C#" src="https://img.shields.io/badge/C%23-6835A1?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white">
+<img alt="C" src="https://img.shields.io/badge/C-455B80?style=for-the-badge&amp;logo=c&amp;logoColor=white">
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+
+**Front end & templates**
+
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-D64D24?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-2563AE?style=for-the-badge&amp;logo=css&amp;logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-173952?style=for-the-badge&amp;logo=react&amp;logoColor=white">
+<img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-147758?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white">
+<img alt="Blade" src="https://img.shields.io/badge/Blade-BB3445?style=for-the-badge&amp;logo=laravel&amp;logoColor=white">
+<img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-096B86?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white">
+<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7042B8?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white">
+
+**Back end & real time**
+
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-D82D23?style=for-the-badge&amp;logo=laravel&amp;logoColor=white">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-367438?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
+<img alt="Express" src="https://img.shields.io/badge/Express-283140?style=for-the-badge&amp;logo=express&amp;logoColor=white">
+<img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white">
+<img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-333444?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white">
+<img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-9B2959?style=for-the-badge&amp;logo=webrtc&amp;logoColor=white">
+
+**Queries & data**
+
+<img alt="SQL" src="https://img.shields.io/badge/SQL-31597C?style=for-the-badge&amp;logo=databricks&amp;logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-16658A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-174B6F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-136844?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white">
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-9B283A?style=for-the-badge">
+<img alt="PySpark" src="https://img.shields.io/badge/PySpark-BF4815?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white">
+
+**Tools**
+
+<img alt="Git" src="https://img.shields.io/badge/Git-CD432B?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-1664BF?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-24273D?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+
+## 📖 Study repositories
+
+[Python](https://github.com/Macedo-Kayki/python-course) · [Java](https://github.com/Macedo-Kayki/Java-Class) · [C# / .NET](https://github.com/Macedo-Kayki/CSharp-course) · [Data structures in C](https://github.com/Macedo-Kayki/c-data-structures) · [HTML, CSS & JavaScript](https://github.com/Macedo-Kayki/web-lessons)
+
+---
+
+## 🟣 GitHub contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img width="100%" alt="Kayki Macedo’s contribution calendar" src="./assets/activity-light.svg">
+</picture>
+
+<sub>Snapshot of my public calendar on 2026-12-22. The light moves across the weeks. [Current activity](https://github.com/Macedo-Kayki)</sub>
