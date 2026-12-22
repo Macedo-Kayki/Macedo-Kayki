@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 284" role="img" preserveAspectRatio="xMidYMid meet">
+<title>152 active days · Dec 21, 2025 – Dec 22, 2026</title>
+<defs>
+<radialGradient id="sky" cx="72%" cy="51%" r="64%"><stop stop-color="#e6e4fc"/><stop offset="1" stop-color="#f8faff"/></radialGradient>
+<linearGradient id="trail"><stop stop-color="#0877c2" stop-opacity="0"/><stop offset="1" stop-color="#0877c2"/></linearGradient>
+<linearGradient id="wing" x2="0" y2="1"><stop stop-color="#eeeaff"/><stop offset=".55" stop-color="#a38af8"/><stop offset="1" stop-color="#6144b6"/></linearGradient>
+<clipPath id="orbit"><rect x="58" y="86" width="850" height="148" rx="12"/></clipPath>
+</defs>
+<style>
+text{font:500 14px Arial,sans-serif;fill:#474975}
+.head{font-size:20px;font-weight:700;fill:#1d2148}
+@keyframes pulse{0%,100%{opacity:.77}50%{opacity:1}}
+@keyframes thrust{from{transform:scaleX(.7)}to{transform:scaleX(1.1)}}
+@media (prefers-reduced-motion:no-preference){
+.glint{animation:pulse 4s ease-in-out infinite}.jet{animation:thrust .24s ease-in-out infinite alternate}}
+@media (prefers-reduced-motion:reduce){.flight{display:none}}
+@media (max-width:580px){
+text{font-size:20px}.head{font-size:26px}.date{font-size:21px}
+.key{font-size:18px}.month{font-size:21px}
+}
+</style>
+<rect x=".5" y=".5" width="919" height="283" rx="18" fill="url(#sky)" stroke="#d4d6ed"/>
+<text class="head" x="24" y="34">152 active days</text>
+<text class="date" text-anchor="end" x="896" y="33">Dec 21, 2025 – Dec 22, 2026</text>
+<path d="M24 50H896 M24 237H896" stroke="#d4d6ed"/>
+<text x="48" y="104" text-anchor="end">Sun</text>
+<text x="48" y="144" text-anchor="end">Tue</text>
+<text x="48" y="184" text-anchor="end">Thu</text>
+<text x="48" y="224" text-anchor="end">Sat</text>
+<text x="82.75" y="75" class="month">Jan</text>
+<text x="161.5" y="75" class="month">Feb</text>
+<text x="224.5" y="75" class="month">Mar</text>
+<text x="287.5" y="75" class="month">Apr</text>
+<text x="350.5" y="75" class="month">May</text>
+<text x="429.25" y="75" class="month">Jun</text>
+<text x="492.25" y="75" class="month">Jul</text>
+<text x="555.25" y="75" class="month">Aug</text>
+<text x="634.0" y="75" class="month">Sep</text>
+<text x="697.0" y="75" class="month">Oct</text>
+<text x="775.75" y="75" class="month">Nov</text>
+<text x="838.75" y="75" class="month">Dec</text>
+<path d="M576.0 199L591.75 179M576.0 199L591.75 199M576.0 199L591.75 219M591.75 119L607.5 99M591.75 119L607.5 119M591.75 159L607.5 159M591.75 179L607.5 179M607.5 99L623.25 99M607.5 119L623.25 119M623.25 119L639.0 119M639.0 119L654.75 139M639.0 159L654.75 159M639.0 159L654.75 179M654.75 179L670.5 179M654.75 199L670.5 219M717.75 119L733.5 139M733.5 139L749.25 139" stroke="#7447c4" opacity=".27" stroke-width=".9" fill="none"/>
+<g data-level="0" transform="translate(72.0 99)"><title>2025-12-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(72.0 119)"><title>2025-12-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(72.0 139)"><title>2025-12-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(72.0 159)"><title>2025-12-24 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(72.0 179)"><title>2025-12-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(72.0 199)"><title>2025-12-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(72.0 219)"><title>2025-12-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 99)"><title>2025-12-28 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 119)"><title>2025-12-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 139)"><title>2025-12-30 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 159)"><title>2025-12-31 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 179)"><title>2026-01-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 199)"><title>2026-01-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(87.75 219)"><title>2026-01-03 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 99)"><title>2026-01-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 119)"><title>2026-01-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 139)"><title>2026-01-06 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 159)"><title>2026-01-07 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 179)"><title>2026-01-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 199)"><title>2026-01-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(103.5 219)"><title>2026-01-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 99)"><title>2026-01-11 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 119)"><title>2026-01-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 139)"><title>2026-01-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 159)"><title>2026-01-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 179)"><title>2026-01-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 199)"><title>2026-01-16 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(119.25 219)"><title>2026-01-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(135.0 99)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-01-18 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(135.0 119)"><title>2026-01-19 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(135.0 139)"><title>2026-01-20 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(135.0 159)"><title>2026-01-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(135.0 179)"><title>2026-01-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(135.0 199)"><title>2026-01-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(135.0 219)"><title>2026-01-24 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 99)"><title>2026-01-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 119)"><title>2026-01-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 139)"><title>2026-01-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 159)"><title>2026-01-28 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 179)"><title>2026-01-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 199)"><title>2026-01-30 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(150.75 219)"><title>2026-01-31 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(166.5 99)"><title>2026-02-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(166.5 119)"><title>2026-02-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(166.5 139)"><title>2026-02-03 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(166.5 159)"><title>2026-02-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(166.5 179)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-02-05 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(166.5 199)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-02-06 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(166.5 219)" class="glint" style="animation-delay:-2.7s;animation-duration:4s"><title>2026-02-07 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(182.25 99)"><title>2026-02-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(182.25 119)"><title>2026-02-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(182.25 139)"><title>2026-02-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(182.25 159)"><title>2026-02-11 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(182.25 179)"><title>2026-02-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(182.25 199)"><title>2026-02-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(182.25 219)"><title>2026-02-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(198.0 99)"><title>2026-02-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(198.0 119)"><title>2026-02-16 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(198.0 139)"><title>2026-02-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(198.0 159)"><title>2026-02-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(198.0 179)"><title>2026-02-19 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(198.0 199)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-02-20 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(198.0 219)"><title>2026-02-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(213.75 99)"><title>2026-02-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(213.75 119)"><title>2026-02-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(213.75 139)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-02-24 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(213.75 159)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-02-25 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(213.75 179)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-02-26 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(213.75 199)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-02-27 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(213.75 219)"><title>2026-02-28 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(229.5 99)"><title>2026-03-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(229.5 119)"><title>2026-03-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(229.5 139)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-03-03 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(229.5 159)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-03-04 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(229.5 179)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-03-05 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(229.5 199)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-03-06 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(229.5 219)"><title>2026-03-07 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(245.25 99)"><title>2026-03-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(245.25 119)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-03-09 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(245.25 139)"><title>2026-03-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(245.25 159)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-03-11 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(245.25 179)"><title>2026-03-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(245.25 199)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-03-13 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(245.25 219)"><title>2026-03-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(261.0 99)"><title>2026-03-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(261.0 119)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-03-16 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(261.0 139)"><title>2026-03-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(261.0 159)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-03-18 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(261.0 179)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-03-19 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(261.0 199)"><title>2026-03-20 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(261.0 219)"><title>2026-03-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(276.75 99)"><title>2026-03-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(276.75 119)"><title>2026-03-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(276.75 139)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-03-24 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(276.75 159)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-03-25 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(276.75 179)"><title>2026-03-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(276.75 199)" class="glint" style="animation-delay:-1.5s;animation-duration:5s"><title>2026-03-27 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(276.75 219)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-03-28 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(292.5 99)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-03-29 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(292.5 119)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-03-30 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(292.5 139)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-03-31 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(292.5 159)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-04-01 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(292.5 179)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-04-02 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(292.5 199)"><title>2026-04-03 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(292.5 219)"><title>2026-04-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(308.25 99)"><title>2026-04-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(308.25 119)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-04-06 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(308.25 139)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-04-07 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(308.25 159)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-04-08 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(308.25 179)"><title>2026-04-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(308.25 199)"><title>2026-04-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(308.25 219)"><title>2026-04-11 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(324.0 99)"><title>2026-04-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(324.0 119)"><title>2026-04-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(324.0 139)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-04-14 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(324.0 159)"><title>2026-04-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(324.0 179)"><title>2026-04-16 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(324.0 199)"><title>2026-04-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(324.0 219)"><title>2026-04-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(339.75 99)"><title>2026-04-19 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(339.75 119)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-04-20 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(339.75 139)"><title>2026-04-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(339.75 159)"><title>2026-04-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(339.75 179)"><title>2026-04-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(339.75 199)"><title>2026-04-24 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(339.75 219)"><title>2026-04-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(355.5 99)"><title>2026-04-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(355.5 119)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-04-27 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(355.5 139)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-04-28 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(355.5 159)" class="glint" style="animation-delay:-3.6s;animation-duration:5s"><title>2026-04-29 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(355.5 179)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-04-30 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(355.5 199)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-05-01 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(355.5 219)"><title>2026-05-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(371.25 99)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-05-03 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(371.25 119)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-05-04 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(371.25 139)"><title>2026-05-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(371.25 159)"><title>2026-05-06 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="3" transform="translate(371.25 179)" class="glint" style="animation-delay:-2.1s;animation-duration:3s"><title>2026-05-07 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<g data-level="0" transform="translate(371.25 199)"><title>2026-05-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(371.25 219)"><title>2026-05-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(387.0 99)"><title>2026-05-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(387.0 119)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-05-11 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(387.0 139)"><title>2026-05-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(387.0 159)"><title>2026-05-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(387.0 179)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-05-14 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(387.0 199)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-05-15 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(387.0 219)" class="glint" style="animation-delay:-0.9s;animation-duration:4s"><title>2026-05-16 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(402.75 99)"><title>2026-05-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(402.75 119)"><title>2026-05-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(402.75 139)"><title>2026-05-19 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(402.75 159)"><title>2026-05-20 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(402.75 179)"><title>2026-05-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(402.75 199)"><title>2026-05-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(402.75 219)"><title>2026-05-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(418.5 99)"><title>2026-05-24 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(418.5 119)" class="glint" style="animation-delay:-3.6s;animation-duration:5s"><title>2026-05-25 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(418.5 139)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-05-26 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(418.5 159)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-05-27 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(418.5 179)"><title>2026-05-28 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(418.5 199)"><title>2026-05-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(418.5 219)"><title>2026-05-30 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(434.25 99)"><title>2026-05-31 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(434.25 119)"><title>2026-06-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(434.25 139)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-06-02 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(434.25 159)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-06-03 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(434.25 179)"><title>2026-06-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(434.25 199)"><title>2026-06-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(434.25 219)"><title>2026-06-06 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(450.0 99)" class="glint" style="animation-delay:-3.6s;animation-duration:5s"><title>2026-06-07 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(450.0 119)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-06-08 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(450.0 139)"><title>2026-06-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(450.0 159)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-06-10 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="3" transform="translate(450.0 179)" class="glint" style="animation-delay:-0.9s;animation-duration:3s"><title>2026-06-11 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<g data-level="2" transform="translate(450.0 199)" class="glint" style="animation-delay:-1.2s;animation-duration:4s"><title>2026-06-12 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(450.0 219)"><title>2026-06-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(465.75 99)"><title>2026-06-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(465.75 119)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-06-15 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(465.75 139)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-06-16 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(465.75 159)"><title>2026-06-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(465.75 179)"><title>2026-06-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(465.75 199)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-06-19 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(465.75 219)"><title>2026-06-20 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(481.5 99)"><title>2026-06-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(481.5 119)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-06-22 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(481.5 139)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-06-23 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(481.5 159)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-06-24 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(481.5 179)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-06-25 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(481.5 199)" class="glint" style="animation-delay:-1.5s;animation-duration:5s"><title>2026-06-26 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(481.5 219)"><title>2026-06-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(497.25 99)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-06-28 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(497.25 119)"><title>2026-06-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(497.25 139)"><title>2026-06-30 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(497.25 159)"><title>2026-07-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="2" transform="translate(497.25 179)" class="glint" style="animation-delay:-3.3s;animation-duration:4s"><title>2026-07-02 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="3" transform="translate(497.25 199)" class="glint" style="animation-delay:-3.6s;animation-duration:3s"><title>2026-07-03 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<g data-level="2" transform="translate(497.25 219)" class="glint" style="animation-delay:-0.0s;animation-duration:4s"><title>2026-07-04 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(513.0 99)"><title>2026-07-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(513.0 119)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-07-06 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(513.0 139)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-07-07 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(513.0 159)"><title>2026-07-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(513.0 179)"><title>2026-07-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(513.0 199)"><title>2026-07-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(513.0 219)"><title>2026-07-11 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(528.75 99)"><title>2026-07-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(528.75 119)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-07-13 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(528.75 139)"><title>2026-07-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(528.75 159)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-07-15 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(528.75 179)"><title>2026-07-16 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(528.75 199)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-07-17 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(528.75 219)"><title>2026-07-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(544.5 99)"><title>2026-07-19 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(544.5 119)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-07-20 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(544.5 139)"><title>2026-07-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(544.5 159)" class="glint" style="animation-delay:-1.5s;animation-duration:5s"><title>2026-07-22 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(544.5 179)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-07-23 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(544.5 199)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-07-24 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(544.5 219)"><title>2026-07-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(560.25 99)"><title>2026-07-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(560.25 119)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-07-27 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(560.25 139)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-07-28 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(560.25 159)" class="glint" style="animation-delay:-3.6s;animation-duration:5s"><title>2026-07-29 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(560.25 179)"><title>2026-07-30 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(560.25 199)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-07-31 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(560.25 219)"><title>2026-08-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(576.0 99)"><title>2026-08-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(576.0 119)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-08-03 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(576.0 139)" class="glint" style="animation-delay:-1.5s;animation-duration:5s"><title>2026-08-04 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(576.0 159)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-08-05 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(576.0 179)"><title>2026-08-06 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="2" transform="translate(576.0 199)" class="glint" style="animation-delay:-2.4s;animation-duration:4s"><title>2026-08-07 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(576.0 219)"><title>2026-08-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(591.75 99)"><title>2026-08-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="2" transform="translate(591.75 119)" class="glint" style="animation-delay:-3.3s;animation-duration:4s"><title>2026-08-10 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="2" transform="translate(591.75 139)" class="glint" style="animation-delay:-3.6s;animation-duration:4s"><title>2026-08-11 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="2" transform="translate(591.75 159)" class="glint" style="animation-delay:-0.0s;animation-duration:4s"><title>2026-08-12 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="2" transform="translate(591.75 179)" class="glint" style="animation-delay:-0.3s;animation-duration:4s"><title>2026-08-13 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="4" transform="translate(591.75 199)" class="glint" style="animation-delay:-0.6s;animation-duration:2s"><title>2026-08-14 · 4/4</title><circle r="7.5" fill="#312078" opacity=".13"/><path transform="scale(1.06)" fill="#312078" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#312078"/></g>
+<g data-level="4" transform="translate(591.75 219)" class="glint" style="animation-delay:-0.9s;animation-duration:2s"><title>2026-08-15 · 4/4</title><circle r="7.5" fill="#312078" opacity=".13"/><path transform="scale(1.06)" fill="#312078" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#312078"/></g>
+<g data-level="2" transform="translate(607.5 99)" class="glint" style="animation-delay:-1.2s;animation-duration:4s"><title>2026-08-16 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="4" transform="translate(607.5 119)" class="glint" style="animation-delay:-1.5s;animation-duration:2s"><title>2026-08-17 · 4/4</title><circle r="7.5" fill="#312078" opacity=".13"/><path transform="scale(1.06)" fill="#312078" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#312078"/></g>
+<g data-level="1" transform="translate(607.5 139)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-08-18 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(607.5 159)" class="glint" style="animation-delay:-2.1s;animation-duration:4s"><title>2026-08-19 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="2" transform="translate(607.5 179)" class="glint" style="animation-delay:-2.4s;animation-duration:4s"><title>2026-08-20 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="1" transform="translate(607.5 199)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-08-21 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(607.5 219)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-08-22 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(623.25 99)" class="glint" style="animation-delay:-3.3s;animation-duration:4s"><title>2026-08-23 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="2" transform="translate(623.25 119)" class="glint" style="animation-delay:-3.6s;animation-duration:4s"><title>2026-08-24 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(623.25 139)"><title>2026-08-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(623.25 159)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-08-26 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(623.25 179)"><title>2026-08-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(623.25 199)"><title>2026-08-28 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(623.25 219)"><title>2026-08-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(639.0 99)" class="glint" style="animation-delay:-1.5s;animation-duration:5s"><title>2026-08-30 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(639.0 119)" class="glint" style="animation-delay:-1.8s;animation-duration:4s"><title>2026-08-31 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="1" transform="translate(639.0 139)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-09-01 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="3" transform="translate(639.0 159)" class="glint" style="animation-delay:-2.4s;animation-duration:3s"><title>2026-09-02 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<g data-level="1" transform="translate(639.0 179)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-09-03 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(639.0 199)" class="glint" style="animation-delay:-3.0s;animation-duration:5s"><title>2026-09-04 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(639.0 219)"><title>2026-09-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(654.75 99)"><title>2026-09-06 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(654.75 119)"><title>2026-09-07 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="2" transform="translate(654.75 139)" class="glint" style="animation-delay:-0.3s;animation-duration:4s"><title>2026-09-08 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="3" transform="translate(654.75 159)" class="glint" style="animation-delay:-0.6s;animation-duration:3s"><title>2026-09-09 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<g data-level="4" transform="translate(654.75 179)" class="glint" style="animation-delay:-0.9s;animation-duration:2s"><title>2026-09-10 · 4/4</title><circle r="7.5" fill="#312078" opacity=".13"/><path transform="scale(1.06)" fill="#312078" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#312078"/></g>
+<g data-level="2" transform="translate(654.75 199)" class="glint" style="animation-delay:-1.2s;animation-duration:4s"><title>2026-09-11 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(654.75 219)"><title>2026-09-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(670.5 99)"><title>2026-09-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(670.5 119)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-09-14 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(670.5 139)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-09-15 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(670.5 159)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-09-16 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(670.5 179)" class="glint" style="animation-delay:-3.0s;animation-duration:4s"><title>2026-09-17 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="1" transform="translate(670.5 199)" class="glint" style="animation-delay:-3.3s;animation-duration:5s"><title>2026-09-18 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(670.5 219)" class="glint" style="animation-delay:-3.6s;animation-duration:4s"><title>2026-09-19 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="2" transform="translate(686.25 99)" class="glint" style="animation-delay:-0.0s;animation-duration:4s"><title>2026-09-20 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="1" transform="translate(686.25 119)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-09-21 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(686.25 139)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-09-22 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(686.25 159)"><title>2026-09-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(686.25 179)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-09-24 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(686.25 199)"><title>2026-09-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(686.25 219)"><title>2026-09-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(702.0 99)"><title>2026-09-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(702.0 119)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-09-28 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(702.0 139)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-09-29 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(702.0 159)"><title>2026-09-30 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="2" transform="translate(702.0 179)" class="glint" style="animation-delay:-3.3s;animation-duration:4s"><title>2026-10-01 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(702.0 199)"><title>2026-10-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(702.0 219)"><title>2026-10-03 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(717.75 99)"><title>2026-10-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="3" transform="translate(717.75 119)" class="glint" style="animation-delay:-0.6s;animation-duration:3s"><title>2026-10-05 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<g data-level="1" transform="translate(717.75 139)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-10-06 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(717.75 159)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-10-07 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(717.75 179)"><title>2026-10-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(717.75 199)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-10-09 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(717.75 219)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-10-10 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(733.5 99)"><title>2026-10-11 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(733.5 119)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-10-12 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(733.5 139)" class="glint" style="animation-delay:-3.0s;animation-duration:4s"><title>2026-10-13 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="0" transform="translate(733.5 159)"><title>2026-10-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(733.5 179)"><title>2026-10-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(733.5 199)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-10-16 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(733.5 219)"><title>2026-10-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(749.25 99)"><title>2026-10-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(749.25 119)" class="glint" style="animation-delay:-0.9s;animation-duration:5s"><title>2026-10-19 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="2" transform="translate(749.25 139)" class="glint" style="animation-delay:-1.2s;animation-duration:4s"><title>2026-10-20 · 2/4</title><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g>
+<g data-level="1" transform="translate(749.25 159)" class="glint" style="animation-delay:-1.5s;animation-duration:5s"><title>2026-10-21 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(749.25 179)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-10-22 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(749.25 199)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-10-23 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(749.25 219)"><title>2026-10-24 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(765.0 99)"><title>2026-10-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(765.0 119)"><title>2026-10-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(765.0 139)"><title>2026-10-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(765.0 159)" class="glint" style="animation-delay:-3.6s;animation-duration:5s"><title>2026-10-28 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(765.0 179)"><title>2026-10-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(765.0 199)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-10-30 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(765.0 219)"><title>2026-10-31 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(780.75 99)"><title>2026-11-01 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(780.75 119)"><title>2026-11-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(780.75 139)"><title>2026-11-03 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(780.75 159)"><title>2026-11-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(780.75 179)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-11-05 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(780.75 199)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-11-06 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(780.75 219)"><title>2026-11-07 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(796.5 99)"><title>2026-11-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(796.5 119)"><title>2026-11-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(796.5 139)"><title>2026-11-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(796.5 159)"><title>2026-11-11 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(796.5 179)" class="glint" style="animation-delay:-0.3s;animation-duration:5s"><title>2026-11-12 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(796.5 199)" class="glint" style="animation-delay:-0.6s;animation-duration:5s"><title>2026-11-13 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(796.5 219)"><title>2026-11-14 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(812.25 99)"><title>2026-11-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(812.25 119)"><title>2026-11-16 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(812.25 139)"><title>2026-11-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(812.25 159)"><title>2026-11-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(812.25 179)" class="glint" style="animation-delay:-2.4s;animation-duration:5s"><title>2026-11-19 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(812.25 199)"><title>2026-11-20 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(812.25 219)"><title>2026-11-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(828.0 99)"><title>2026-11-22 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(828.0 119)"><title>2026-11-23 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(828.0 139)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-11-24 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(828.0 159)"><title>2026-11-25 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(828.0 179)"><title>2026-11-26 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(828.0 199)"><title>2026-11-27 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(828.0 219)"><title>2026-11-28 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(843.75 99)"><title>2026-11-29 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(843.75 119)" class="glint" style="animation-delay:-1.8s;animation-duration:5s"><title>2026-11-30 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="1" transform="translate(843.75 139)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-12-01 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(843.75 159)"><title>2026-12-02 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(843.75 179)" class="glint" style="animation-delay:-2.7s;animation-duration:5s"><title>2026-12-03 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(843.75 199)"><title>2026-12-04 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(843.75 219)"><title>2026-12-05 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(859.5 99)"><title>2026-12-06 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(859.5 119)" class="glint" style="animation-delay:-0.0s;animation-duration:5s"><title>2026-12-07 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(859.5 139)"><title>2026-12-08 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(859.5 159)"><title>2026-12-09 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(859.5 179)"><title>2026-12-10 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(859.5 199)" class="glint" style="animation-delay:-1.2s;animation-duration:5s"><title>2026-12-11 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(859.5 219)"><title>2026-12-12 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(875.25 99)"><title>2026-12-13 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(875.25 119)" class="glint" style="animation-delay:-2.1s;animation-duration:5s"><title>2026-12-14 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(875.25 139)"><title>2026-12-15 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(875.25 159)"><title>2026-12-16 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(875.25 179)"><title>2026-12-17 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(875.25 199)"><title>2026-12-18 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="1" transform="translate(875.25 219)" class="glint" style="animation-delay:-3.6s;animation-duration:5s"><title>2026-12-19 · 1/4</title><circle r="2.55" fill="#9274cf"/></g>
+<g data-level="0" transform="translate(891.0 99)"><title>2026-12-20 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="0" transform="translate(891.0 119)"><title>2026-12-21 · 0/4</title><circle r="1.55" fill="#bfc4dc"/></g>
+<g data-level="3" transform="translate(891.0 139)" class="glint" style="animation-delay:-0.6s;animation-duration:3s"><title>2026-12-22 · 3/4</title><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g>
+<text class="key" x="24" y="263">Each column is one week</text>
+<text class="key" text-anchor="end" x="682" y="263">Less</text><g transform="translate(704 258)"><circle r="1.55" fill="#bfc4dc"/></g><g transform="translate(737 258)"><circle r="2.55" fill="#9274cf"/></g><g transform="translate(770 258)"><circle r="5.65" fill="#7447c4" opacity=".13"/><circle r="3.45" fill="#7447c4"/></g><g transform="translate(803 258)"><circle r="6.5" fill="#0072af" opacity=".13"/><path transform="scale(0.86)" fill="#0072af" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#0072af"/></g><g transform="translate(836 258)"><circle r="7.5" fill="#312078" opacity=".13"/><path transform="scale(1.06)" fill="#312078" d="M0 -7Q.9 -.9 7 0Q.9 .9 0 7Q-.9 .9 -7 0Q-.9 -.9 0 -7Z"/><circle r="2.2" fill="#312078"/></g><text class="key" x="849" y="263">More</text>
+<g clip-path="url(#orbit)"><g class="flight">
+<animateMotion dur="26s" rotate="auto" repeatCount="indefinite" calcMode="paced" path="M20 167 C120 167 137 90 237 128 S366 218 466 180 S611 95 702 133 S830 216 997 129"/>
+<path d="M-74 0Q-39 -1 -10 -2V2Q-39 1 -74 0" fill="url(#trail)"/>
+<g transform="translate(-10 0)"><path class="jet" d="M0 -2.2L-19 0L0 2.2Z" fill="#0877c2"/><path d="M0 -1L-9 0L0 1Z" fill="white"/></g>
+<path d="M7 0L-12 -10L-8 -3L-11 0L-8 3L-12 10Z" stroke="#7350b9" stroke-linejoin="round" fill="url(#wing)"/>
+<path d="M-10 -3Q4 -6 16 0Q4 6 -10 3L-8 0Z" fill="#f6f8ff" stroke="#514190" stroke-width="1.1"/>
+<path d="M0 -2Q6 -2 10 0Q6 2 0 2Z" fill="#353672"/>
+<path d="M1 -1H5M-9 -2V2" stroke="#54eaff" stroke-width="1.4"/>
+</g></g></svg>

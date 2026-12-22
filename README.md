@@ -58,11 +58,11 @@ Sou responsável pelo desenvolvimento do **portal juninhos.com** e pela criaçã
 
 <p><img alt="HTML5" src="https://img.shields.io/badge/HTML5-D64D24?style=for-the-badge&amp;logo=html5&amp;logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-2563AE?style=for-the-badge&amp;logo=css&amp;logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-173952?style=for-the-badge&amp;logo=react&amp;logoColor=white"> <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-147758?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white"> <img alt="Blade" src="https://img.shields.io/badge/Blade-BB3445?style=for-the-badge&amp;logo=laravel&amp;logoColor=white"> <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-096B86?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7042B8?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white"></p>
 
-**Back-end, APIs e tempo real**
+**Backend e integrações**
 
 <p><img alt="Laravel" src="https://img.shields.io/badge/Laravel-D82D23?style=for-the-badge&amp;logo=laravel&amp;logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-367438?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white"> <img alt="Express" src="https://img.shields.io/badge/Express-283140?style=for-the-badge&amp;logo=express&amp;logoColor=white"> <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white"> <img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-333444?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white"> <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-9B2959?style=for-the-badge&amp;logo=webrtc&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007C70?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white"> <img alt="Uvicorn" src="https://img.shields.io/badge/Uvicorn-375387?style=for-the-badge&amp;logo=python&amp;logoColor=white"></p>
 
-**SQL e bancos de dados**
+**Bancos de dados**
 
 <p><img alt="SQL" src="https://img.shields.io/badge/SQL-31597C?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-16658A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-174B6F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-136844?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"> <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-9B283A?style=for-the-badge"></p>
 
@@ -99,4 +99,4 @@ Sou responsável pelo desenvolvimento do **portal juninhos.com** e pela criaçã
   <img width="100%" alt="Calendário de contribuições de Kayki Macedo" src="./assets/activity-light.svg">
 </picture>
 
-<sub>Retrato do calendário público em 2026-12-22. Cada coluna é uma semana, de domingo a sábado. A nave segue as semanas da esquerda para a direita. As estrelas vão de 0 (sem contribuições) a 4 (maior intensidade). [Atividade atual](https://github.com/Macedo-Kayki)</sub>
+<sub>Recorte do calendário público · [Atividade atual](https://github.com/Macedo-Kayki)</sub>
