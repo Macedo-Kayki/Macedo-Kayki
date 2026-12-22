@@ -32,6 +32,7 @@ Também desenvolvo relatórios no **JasperReports**, desde as consultas SQL que 
 | Projeto | O que construí | Destaques | Links |
 | :--- | :--- | :--- | :--- |
 | **CompTracker** | Painéis para comparar equipes de VALORANT por mapa e analisar cada round. | **41,7 mil partidas** e **1,7 milhão de rounds** até 20/10/2026. Python, PySpark, Spark SQL. | [Código](https://github.com/Macedo-Kayki/CompTracker) |
+| **SignGlove · Luva Intérprete de Libras** | Trabalhei no firmware e na interface web para ajudar quem não conhece Libras a acompanhar a soletração manual. | O ESP32 lê cinco sensores de flexão para identificar letras. A interface recebe o texto pelo Firebase e pode lê-lo em voz alta. | [Firmware](https://github.com/Macedo-Kayki/LIL-SignGlove) · [Web](https://github.com/Macedo-Kayki/signglove) |
 | **ScreenShare** | Compartilhamento de tela em tempo real entre navegadores. | Node.js, Express e Socket.IO para sinalização. WebRTC para transmissão direta. | [Código](https://github.com/Macedo-Kayki/screenshare) |
 | **Juninhos** | Desenvolvi a v2 do site, o bot Juninho e o painel do censo e de ideias. | Site e bot em operação. Portal e jogo em desenvolvimento. | [Site](https://juninhos.com) · [Painel](https://github.com/Macedo-Kayki/Leitura-CSV-Juninhos) |
 
@@ -66,7 +67,7 @@ Sou responsável pelo desenvolvimento do **portal juninhos.com** e pela criaçã
 
 **Bancos de dados**
 
-<p><img alt="SQL" src="https://img.shields.io/badge/SQL-31597C?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-16658A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-174B6F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-136844?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"> <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-9B283A?style=for-the-badge"></p>
+<p><img alt="SQL" src="https://img.shields.io/badge/SQL-31597C?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-16658A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-174B6F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-136844?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"> <img alt="Firebase Realtime Database" src="https://img.shields.io/badge/Firebase%20Realtime%20Database-A54D15?style=for-the-badge&amp;logo=firebase&amp;logoColor=white"> <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-9B283A?style=for-the-badge"></p>
 
 **Big Data e processamento**
 
@@ -83,6 +84,10 @@ Sou responsável pelo desenvolvimento do **portal juninhos.com** e pela criaçã
 **Visualização de dados**
 
 <p><img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-326B94?style=for-the-badge"> <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-246C70?style=for-the-badge"> <img alt="Chart.js" src="https://img.shields.io/badge/Chart.js-C43860?style=for-the-badge&amp;logo=chartdotjs&amp;logoColor=white"></p>
+
+**Sistemas embarcados e sensores**
+
+<p><img alt="ESP32" src="https://img.shields.io/badge/ESP32-AC3440?style=for-the-badge&amp;logo=espressif&amp;logoColor=white"> <img alt="Arduino" src="https://img.shields.io/badge/Arduino-007A81?style=for-the-badge&amp;logo=arduino&amp;logoColor=white"> <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-B34D19?style=for-the-badge&amp;logo=platformio&amp;logoColor=white"> <img alt="Sensores de flexão" src="https://img.shields.io/badge/Sensores%20de%20flexão-604699?style=for-the-badge"> <img alt="MPU6050" src="https://img.shields.io/badge/MPU6050-315897?style=for-the-badge"></p>
 
 **Ferramentas**
 
