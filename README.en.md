@@ -32,7 +32,7 @@ I also build reports in **JasperReports**, from writing SQL queries in **Postgre
 | Project | What I built | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **CompTracker** | Dashboards to compare VALORANT teams by map and analyze individual rounds. | **41,700 matches** and **1.7 million rounds** through Oct 20, 2026. Python, PySpark, Spark SQL. | [Code](https://github.com/Macedo-Kayki/CompTracker) |
-| **SignGlove · Brazilian Sign Language (Libras) Glove** | I worked on the firmware and web interface to help people who don’t know Libras follow fingerspelling. | The ESP32 reads five flex sensors to identify letters. The web app retrieves the text from Firebase and can read it aloud. | [Firmware](https://github.com/Macedo-Kayki/LIL-SignGlove) · [Web](https://github.com/Macedo-Kayki/signglove) |
+| **SignGlove · Brazilian Sign Language (Libras) Glove** | I worked on the firmware and web interface to help people who don’t know Libras follow fingerspelling. | The ESP32 identifies letters from finger positions. The web app retrieves the text from Firebase and can read it aloud. | [Firmware](https://github.com/Macedo-Kayki/LIL-SignGlove) · [Web](https://github.com/Macedo-Kayki/signglove) |
 | **ScreenShare** | Real-time screen sharing between browsers. | Node.js, Express and Socket.IO for signaling. WebRTC for peer-to-peer streaming. | [Code](https://github.com/Macedo-Kayki/screenshare) |
 | **Juninhos** | I built v2 of the website, the Juninho bot and the survey and ideas dashboard. | Website and bot live. Portal and game in development. | [Site](https://juninhos.com) · [Dashboard](https://github.com/Macedo-Kayki/Leitura-CSV-Juninhos) |
 
@@ -87,7 +87,7 @@ I’m responsible for developing the **juninhos.com portal** and creating the **
 
 **Embedded systems and sensors**
 
-<p><img alt="ESP32" src="https://img.shields.io/badge/ESP32-AC3440?style=for-the-badge&amp;logo=espressif&amp;logoColor=white"> <img alt="Arduino" src="https://img.shields.io/badge/Arduino-007A81?style=for-the-badge&amp;logo=arduino&amp;logoColor=white"> <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-B34D19?style=for-the-badge&amp;logo=platformio&amp;logoColor=white"> <img alt="Flex sensors" src="https://img.shields.io/badge/Flex%20sensors-604699?style=for-the-badge"> <img alt="MPU6050" src="https://img.shields.io/badge/MPU6050-315897?style=for-the-badge"></p>
+<p><img alt="ESP32" src="https://img.shields.io/badge/ESP32-AC3440?style=for-the-badge&amp;logo=espressif&amp;logoColor=white"> <img alt="Arduino" src="https://img.shields.io/badge/Arduino-007A81?style=for-the-badge&amp;logo=arduino&amp;logoColor=white"> <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-B34D19?style=for-the-badge&amp;logo=platformio&amp;logoColor=white"></p>
 
 **Tools**
 
